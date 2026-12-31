@@ -69,11 +69,21 @@ nav{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px,calc((100
 .sub a:hover{background:var(--green);color:#fff}
 .explore{background:var(--red);color:#fff;display:grid;grid-template-columns:5fr 7fr;gap:clamp(28px,6vw,88px);align-items:center}
 .explore .lead{margin:18px 0 26px}
-.explore .btn,.year .btn{background:var(--gold);border-color:var(--gold);color:var(--green)}
-.explore .btn:hover{background:var(--green);border-color:var(--green);color:#fff}
+.year .btn{background:var(--gold);border-color:var(--gold);color:var(--green)}
+.explore .btn{width:100%;max-width:520px;min-height:92px;padding:18px 28px;gap:18px;border-radius:28px 6px;background:#fff;border-color:#fff;color:var(--green);font-weight:700;font-size:clamp(23px,2.2vw,31px)}
+.explore .btn svg{width:32px;height:32px;flex:none}
+[dir=rtl] .explore .btn svg{transform:scaleX(-1)}
+.explore .btn:hover{background:var(--gold);border-color:var(--gold)}
 .explore :focus-visible,.year :focus-visible{outline-color:var(--gold)}
 .pics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.pics img{width:100%;height:100%;aspect-ratio:9/16;object-fit:cover;border-radius:28px 0}
+/* The link stays still and the photo inside it floats, so the pointer never loses it */
+.pics a{display:block;color:#fff;text-decoration:none;border-radius:28px 0}
+.fly{position:relative;display:block;height:100%;border-radius:28px 0;overflow:hidden;transition:translate .35s ease-out,box-shadow .35s}
+.pics img{width:100%;height:100%;aspect-ratio:9/16;object-fit:cover;transition:transform .6s}
+.fly b{position:absolute;inset:auto 0 0;padding:48px 12px 14px;background:linear-gradient(transparent,#0f2518e6);font:700 17px/1.35 var(--display)}
+.pics a:is(:hover,:focus-visible) .fly{translate:0 -16px;box-shadow:0 26px 30px -10px #0009;animation:float 1.6s .35s ease-in-out infinite alternate}
+.pics a:is(:hover,:focus-visible) img{transform:scale(1.07)}
+@keyframes float{to{transform:translateY(8px) rotate(-1.2deg)}}
 
 /* Videos */
 .videos{background:var(--green);color:#fff;padding-inline:0}
@@ -126,6 +136,8 @@ nav{display:flex;align-items:center;gap:20px;padding:14px max(5vw,16px,calc((100
 .ville .frame{aspect-ratio:1}
 .ville .frame::before,.ville .frame::after{border-color:var(--gold)}
 .places{display:grid;grid-template-columns:repeat(3,1fr);gap:44px 28px;margin-top:clamp(36px,5vw,64px)}
+.places li{scroll-margin-top:28px}
+.places li:target img{outline:4px solid var(--gold);outline-offset:5px}
 .places img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:28px 0}
 .places li:first-child img{object-position:50% 61%}
 .places li:nth-child(2) img{object-position:50% 12%}
@@ -256,4 +268,4 @@ footer p{margin-inline-end:auto}
   .pics{grid-template-columns:1fr 1fr}.pics img{aspect-ratio:1}
   footer{flex-wrap:wrap;gap:6px 24px}footer p{flex-basis:100%}
 }
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.petals{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}.petals{display:none}.pics .fly{animation:none!important}}

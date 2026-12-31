@@ -48,7 +48,7 @@
     }).join("");
   }
 
-  /* Two pages in one file: home, and the town page (#ville, #traditions, #visite, #zman) */
+  /* Two pages in one file: home, and the town page (#ville, #mots, #traditions, #visite, #zman) */
   function route() {
     const id = location.hash.slice(1), target = id && document.getElementById(id);
     const view = target && target.closest(".v-town") ? "town" : "home";

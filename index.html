@@ -123,7 +123,7 @@
       <a class="btn line" href="#contact" data-i="cta2">نصوّروا معاً</a>
     </div>
   </div>
-  <div class="sub v-town"><a href="#lieux" data-i="sub1">الأماكن</a><a href="#traditions" data-i="sub2">العادات على مدار السنة</a><a href="#visite" data-i="sub3">الزيارة</a><a href="#zman" data-i="sub4">المعمورة زمان</a></div>
+  <div class="sub v-town"><a href="#lieux" data-i="sub1">الأماكن</a><a href="#mots" data-i="sub5">الكلمات</a><a href="#traditions" data-i="sub2">العادات على مدار السنة</a><a href="#visite" data-i="sub3">الزيارة</a><a href="#zman" data-i="sub4">المعمورة زمان</a></div>
 </header>
 <div class="tiles" aria-hidden="true"></div>
 
@@ -150,24 +150,14 @@
   </div>
 </section>
 
-<section class="words band v-home" id="mots">
-  <h2 data-i="gH">كلمات من المعمورة</h2>
-  <div class="grid">
-    <div class="foundou"><h3 data-i="g0t">فوندو</h3><p data-i="g0">كلمة دخلت الدارجة التونسية من الإيطالية fondo، أي «عميق»، وتُقال عن الشيء الثمين المتقن الصنع. وهكذا نرى المعمورة.</p></div>
-    <dl>
-      <div><dt data-i="g1t">الزهر</dt><dd data-i="g1">زهر النارنج، يُجمع في الربيع ويُقطَّر لاستخراج ماء الزهر.</dd></div>
-      <div><dt data-i="g2t">الزقوقو</dt><dd data-i="g2">بذور الصنوبر الحلبي، تُطحن لتحضير عصيدة المولد.</dd></div>
-      <div><dt data-i="g3t">الملوخية</dt><dd data-i="g3">أوراق تُجفَّف وتُطحن، ثم تُطبخ على مهل في الزيت مع اللحم.</dd></div>
-      <div><dt data-i="g4t">الميعاد</dt><dd data-i="g4">لقاء أهالي المعمورة في السوق ثالث أيام العيد.</dd></div>
-      <div><dt data-i="g5t">الزاوية</dt><dd data-i="g5">مقام وليّ صالح، يزوره الناس ويجتمعون حوله.</dd></div>
-      <div><dt data-i="g6t">السبخة</dt><dd data-i="g6">أرض منخفضة مالحة، يغمرها الماء شتاءً ويجفّ كثير منها صيفاً.</dd></div>
-    </dl>
-  </div>
-</section>
-
 <section class="explore band v-home" id="decouvrir">
-  <div><h2 data-i="eH">اكتشفوا المعمورة</h2><p class="lead" data-i="eL">أماكنها، عاداتها على مدار السنة، صورها القديمة، وكل ما تحتاجونه لزيارتها.</p><a class="btn" href="#ville" data-i="eB">ادخلوا صفحة المدينة</a></div>
-  <div class="pics"><img src="assets/places/zaouia.jpg" alt="" loading="lazy"><img src="assets/places/tawba.jpg" alt="" loading="lazy"><img src="assets/places/bungalows.jpg" alt="" loading="lazy"><img src="assets/places/shatt.jpg" alt="" loading="lazy"></div>
+  <div><h2 data-i="eH">اكتشفوا المعمورة</h2><p class="lead" data-i="eL">أماكنها، عاداتها على مدار السنة، صورها القديمة، وكل ما تحتاجونه لزيارتها.</p><a class="btn" href="#ville"><span data-i="eB">ادخلوا صفحة المدينة</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+  <div class="pics">
+    <a href="#lieu-zaouia"><span class="fly"><img src="assets/places/zaouia.jpg" alt="" loading="lazy"><b data-i="p1t">سيدي أحمد بن داود</b></span></a>
+    <a href="#lieu-tawba"><span class="fly"><img src="assets/places/tawba.jpg" alt="" loading="lazy"><b data-i="p5t">جامع التوبة</b></span></a>
+    <a href="#lieu-bungalows"><span class="fly"><img src="assets/places/bungalows.jpg" alt="" loading="lazy"><b data-i="p6t">البنغالوهات</b></span></a>
+    <a href="#lieu-shatt"><span class="fly"><img src="assets/places/shatt.jpg" alt="" loading="lazy"><b data-i="p4t">الشاطئ</b></span></a>
+  </div>
 </section>
 
 <section class="ville band v-town" id="ville">
@@ -180,12 +170,12 @@
     <figure class="frame"><img src="assets/minaret.jpg" alt="صومعة المعمورة فوق أسطح المدينة" width="1080" height="1073" loading="lazy"></figure>
   </div>
   <ul class="places" id="lieux">
-    <li><figure><img src="assets/places/zaouia.jpg" alt="" width="601" height="1078" loading="lazy"><figcaption data-i="p1c">باب الزاوية</figcaption></figure><h3 data-i="p1t">سيدي أحمد بن داود</h3><p data-i="p1">مقام الولي الصالح الذي يزوره الأهالي في العيد، ويحمل المهرجان الصيفي اسمه.</p></li>
-    <li><figure><img src="assets/places/tawba.jpg" alt="" width="588" height="755" loading="lazy"><figcaption data-i="p5c">الصومعة والقبة</figcaption></figure><h3 data-i="p5t">جامع التوبة</h3><p data-i="p5">من أقدم مباني المعمورة، ويُقال إن عمره نحو 400 سنة.</p></li>
+    <li id="lieu-zaouia"><figure><img src="assets/places/zaouia.jpg" alt="" width="601" height="1078" loading="lazy"><figcaption data-i="p1c">باب الزاوية</figcaption></figure><h3 data-i="p1t">سيدي أحمد بن داود</h3><p data-i="p1">مقام الولي الصالح الذي يزوره الأهالي في العيد، ويحمل المهرجان الصيفي اسمه.</p></li>
+    <li id="lieu-tawba"><figure><img src="assets/places/tawba.jpg" alt="" width="588" height="755" loading="lazy"><figcaption data-i="p5c">الصومعة والقبة</figcaption></figure><h3 data-i="p5t">جامع التوبة</h3><p data-i="p5">من أقدم مباني المعمورة، ويُقال إن عمره نحو 400 سنة.</p></li>
     <li><figure><img src="assets/places/ksar.jpg" alt="" width="960" height="1357" loading="lazy"><figcaption data-i="p2c">باب قديم في المعمورة</figcaption></figure><h3 data-i="p2t">القصر</h3><p data-i="p2">أقدم أحياء المدينة، بأزقته الضيقة وبيوته المبنية بالحجارة المحلية.</p></li>
-    <li><figure><img src="assets/places/bungalows.jpg" alt="" width="1280" height="505" loading="lazy"><figcaption data-i="p6c">بيوت بيضاء بأقواس وقباب بين النخيل</figcaption></figure><h3 data-i="p6t">البنغالوهات</h3><p data-i="p6">بيوت اصطياف قرب البحر، يُروى أنها بُنيت للسياحة في فترة الاستعمار الفرنسي.</p></li>
+    <li id="lieu-bungalows"><figure><img src="assets/places/bungalows.jpg" alt="" width="1280" height="505" loading="lazy"><figcaption data-i="p6c">بيوت بيضاء بأقواس وقباب بين النخيل</figcaption></figure><h3 data-i="p6t">البنغالوهات</h3><p data-i="p6">بيوت اصطياف قرب البحر، يُروى أنها بُنيت للسياحة في فترة الاستعمار الفرنسي.</p></li>
     <li><figure><img src="assets/places/sebkha.jpg" alt="" width="960" height="432" loading="lazy"><figcaption data-i="p3c">طيور فوق السبخة</figcaption></figure><h3 data-i="p3t">السبخة</h3><p data-i="p3">94 هكتاراً ضمن موقع رامسار محمي، تقصده الطيور المهاجرة كل شتاء.</p></li>
-    <li><figure><img src="assets/places/shatt.jpg" alt="" width="516" height="387" loading="lazy"><figcaption data-i="p4c">الرمل والنخيل على حافة البحر</figcaption></figure><h3 data-i="p4t">الشاطئ</h3><p data-i="p4">شريط رملي طويل على المتوسط، يفصله حزام من الكثبان عن السبخة.</p></li>
+    <li id="lieu-shatt"><figure><img src="assets/places/shatt.jpg" alt="" width="516" height="387" loading="lazy"><figcaption data-i="p4c">الرمل والنخيل على حافة البحر</figcaption></figure><h3 data-i="p4t">الشاطئ</h3><p data-i="p4">شريط رملي طويل على المتوسط، يفصله حزام من الكثبان عن السبخة.</p></li>
   </ul>
   <div class="map">
     <figure class="frame"><img src="assets/places/carte.jpg" alt="صورة جوية للمعمورة وسبختها وشاطئها" width="624" height="626" loading="lazy"><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 12c0 9 12 20 12 20s12-11 12-20A12 12 0 0 0 12 0Z" fill="#f4bd4c"/><circle cx="12" cy="12" r="5" fill="#183624"/></svg></figure>
@@ -197,6 +187,21 @@
   </div>
   <p class="src" data-i="cS">المصادر: ويكيبيديا، بطاقة رامسار (2007).</p>
   <p class="src"><span data-i="cC">الصور (مقصوصة في العرض):</span> <bdi><a href="https://commons.wikimedia.org/wiki/File:Porte_Al_Maamoura_2.jpg" target="_blank" rel="noopener">M.Rais</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>)</bdi> · <bdi><a href="https://commons.wikimedia.org/wiki/File:Sebkha_Maamoura_01.jpg" target="_blank" rel="noopener">Midouamine</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>)</bdi> · <bdi><a href="https://commons.wikimedia.org/wiki/File:El_Ma%C3%A2moura_et_Sebkha_El_Ma%C3%A2moura.jpg" target="_blank" rel="noopener">NASA</a></bdi></p>
+</section>
+
+<section class="words band v-town" id="mots">
+  <h2 data-i="gH">كلمات من المعمورة</h2>
+  <div class="grid">
+    <div class="foundou"><h3 data-i="g0t">فوندو</h3><p data-i="g0">كلمة دخلت الدارجة التونسية من الإيطالية fondo، أي «عميق»، وتُقال عن الشيء الثمين المتقن الصنع. وهكذا نرى المعمورة.</p></div>
+    <dl>
+      <div><dt data-i="g1t">الزهر</dt><dd data-i="g1">زهر النارنج، يُجمع في الربيع ويُقطَّر لاستخراج ماء الزهر.</dd></div>
+      <div><dt data-i="g2t">الزقوقو</dt><dd data-i="g2">بذور الصنوبر الحلبي، تُطحن لتحضير عصيدة المولد.</dd></div>
+      <div><dt data-i="g3t">الملوخية</dt><dd data-i="g3">أوراق تُجفَّف وتُطحن، ثم تُطبخ على مهل في الزيت مع اللحم.</dd></div>
+      <div><dt data-i="g4t">الميعاد</dt><dd data-i="g4">لقاء أهالي المعمورة في السوق ثالث أيام العيد.</dd></div>
+      <div><dt data-i="g5t">الزاوية</dt><dd data-i="g5">مقام وليّ صالح، يزوره الناس ويجتمعون حوله.</dd></div>
+      <div><dt data-i="g6t">السبخة</dt><dd data-i="g6">أرض منخفضة مالحة، يغمرها الماء شتاءً ويجفّ كثير منها صيفاً.</dd></div>
+    </dl>
+  </div>
 </section>
 
 <section class="year band v-town" id="traditions">
