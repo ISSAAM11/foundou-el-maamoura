@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Foundou El Maamoura</title>
-<meta name="claude:search" content="Single-page website for Foundou El Maamoura, a digital heritage project by JCI Maamoura in Tunisia. Visitors watch reels about local traditions, read about the town and the initiative, and prepare a message to film a video or sponsor one. Arabic, French and English, styled as a gold, green and red travel poster with a minaret and orange blossom.">
+<meta name="claude:search" content="Single-page website for Foundou El Maamoura, a digital heritage project by JCI Maamoura in Tunisia. Visitors watch reels about local traditions, read about the town and the initiative, see photos of its places, follow the year's traditions on a calendar, plan a visit, learn local words, open its location in Google Maps, and prepare a message to film a video or sponsor one. Arabic, French and English, styled as a gold, green and red travel poster with a minaret and orange blossom.">
 <meta name="description" content="فوندو المعمورة: مشروع ثقافي رقمي من JCI Maamoura للتعريف بالموروث الثقافي لمدينة المعمورة.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="icon" href="assets/logo.png">
@@ -12,7 +12,7 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kufam:wght@500;700;800&family=Readex+Pro:wght@300;400;500;600&display=swap">
 <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-view="home">
 
 <!-- Shapes reused across the page -->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -30,7 +30,7 @@
 </svg>
 
 <header class="hero" id="top">
-  <svg class="scene" viewBox="0 0 1440 820" aria-hidden="true">
+  <svg class="scene v-home" viewBox="0 0 1440 820" aria-hidden="true">
     <defs>
       <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6c64f"/><stop offset=".78" stop-color="#f2a94a"/></linearGradient>
       <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4f8f80"/><stop offset="1" stop-color="#2b665c"/></linearGradient>
@@ -98,9 +98,10 @@
       <use href="#blossom" x="28" y="66" width="104" height="104"/><use href="#blossom" x="120" y="120" width="86" height="86"/><use href="#blossom" x="-26" y="152" width="92" height="92"/><use href="#blossom" x="158" y="206" width="70" height="70"/>
     </g>
   </svg>
-  <div class="petals" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="petals v-home" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
 
   <nav aria-label="Menu">
+    <a class="home v-town" href="#top"><img src="assets/logo.png" alt="فوندو المعمورة" width="880" height="525"></a>
     <button id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Menu"><span></span><span></span></button>
     <div id="links">
       <a href="#videos" data-i="nav1">الفيديوهات</a>
@@ -114,7 +115,7 @@
     </div>
   </nav>
 
-  <div class="intro">
+  <div class="intro v-home">
     <h1><img src="assets/logo.png" alt="فوندو المعمورة" width="880" height="525"></h1>
     <p data-i="tag">نصوّروا حكايات المعمورة، عاداتها وجمالها، قبل ما يطويها النسيان.</p>
     <div class="cta">
@@ -122,11 +123,12 @@
       <a class="btn line" href="#contact" data-i="cta2">نصوّروا معاً</a>
     </div>
   </div>
+  <div class="sub v-town"><a href="#lieux" data-i="sub1">الأماكن</a><a href="#traditions" data-i="sub2">العادات على مدار السنة</a><a href="#visite" data-i="sub3">الزيارة</a><a href="#zman" data-i="sub4">المعمورة زمان</a></div>
 </header>
 <div class="tiles" aria-hidden="true"></div>
 
 <main>
-<section class="videos band" id="videos">
+<section class="videos band v-home" id="videos">
   <div class="head">
     <h2 data-i="vH">حكايات صوّرناها</h2>
     <div class="arrows"><button type="button" id="prev" aria-label="السابق"><svg aria-hidden="true"><use href="#arrow"/></svg></button><button type="button" id="next" aria-label="التالي"><svg aria-hidden="true"><use href="#arrow"/></svg></button></div>
@@ -135,7 +137,7 @@
   <div class="rail" id="rail" tabindex="0" aria-label="Videos"></div>
 </section>
 
-<section class="initiative band" id="initiative">
+<section class="initiative band v-home" id="initiative">
   <figure class="frame"><img src="assets/recolte.jpg" alt="امرأة من المعمورة تجمع زهر النارنج وتتحدث إلى فريق فوندو المعمورة" loading="lazy"></figure>
   <div>
     <h2 data-i="iH">ما هو فوندو المعمورة؟</h2>
@@ -148,7 +150,27 @@
   </div>
 </section>
 
-<section class="ville band" id="ville">
+<section class="words band v-home" id="mots">
+  <h2 data-i="gH">كلمات من المعمورة</h2>
+  <div class="grid">
+    <div class="foundou"><h3 data-i="g0t">فوندو</h3><p data-i="g0">كلمة دخلت الدارجة التونسية من الإيطالية fondo، أي «عميق»، وتُقال عن الشيء الثمين المتقن الصنع. وهكذا نرى المعمورة.</p></div>
+    <dl>
+      <div><dt data-i="g1t">الزهر</dt><dd data-i="g1">زهر النارنج، يُجمع في الربيع ويُقطَّر لاستخراج ماء الزهر.</dd></div>
+      <div><dt data-i="g2t">الزقوقو</dt><dd data-i="g2">بذور الصنوبر الحلبي، تُطحن لتحضير عصيدة المولد.</dd></div>
+      <div><dt data-i="g3t">الملوخية</dt><dd data-i="g3">أوراق تُجفَّف وتُطحن، ثم تُطبخ على مهل في الزيت مع اللحم.</dd></div>
+      <div><dt data-i="g4t">الميعاد</dt><dd data-i="g4">لقاء أهالي المعمورة في السوق ثالث أيام العيد.</dd></div>
+      <div><dt data-i="g5t">الزاوية</dt><dd data-i="g5">مقام وليّ صالح، يزوره الناس ويجتمعون حوله.</dd></div>
+      <div><dt data-i="g6t">السبخة</dt><dd data-i="g6">أرض منخفضة مالحة، يغمرها الماء شتاءً ويجفّ كثير منها صيفاً.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="explore band v-home" id="decouvrir">
+  <div><h2 data-i="eH">اكتشفوا المعمورة</h2><p class="lead" data-i="eL">أماكنها، عاداتها على مدار السنة، صورها القديمة، وكل ما تحتاجونه لزيارتها.</p><a class="btn" href="#ville" data-i="eB">ادخلوا صفحة المدينة</a></div>
+  <div class="pics"><img src="assets/places/zaouia.jpg" alt="" loading="lazy"><img src="assets/places/tawba.jpg" alt="" loading="lazy"><img src="assets/places/bungalows.jpg" alt="" loading="lazy"><img src="assets/places/shatt.jpg" alt="" loading="lazy"></div>
+</section>
+
+<section class="ville band v-town" id="ville">
   <div class="top">
     <div>
       <h2 data-i="cH">المعمورة، «المكان المأهول»</h2>
@@ -157,17 +179,70 @@
     </div>
     <figure class="frame"><img src="assets/minaret.jpg" alt="صومعة المعمورة فوق أسطح المدينة" width="1080" height="1073" loading="lazy"></figure>
   </div>
-  <ul class="places">
-    <li><h3 data-i="p1t">سيدي أحمد بن داود</h3><p data-i="p1">مقام الولي الصالح الذي يزوره الأهالي في العيد، ويحمل المهرجان الصيفي اسمه.</p></li>
-    <li><h3 data-i="p2t">القصر</h3><p data-i="p2">أقدم أحياء المدينة، بأزقته الضيقة وبيوته المبنية بالحجارة المحلية.</p></li>
-    <li><h3 data-i="p3t">السبخة</h3><p data-i="p3">94 هكتاراً ضمن موقع رامسار محمي، تقصده الطيور المهاجرة كل شتاء.</p></li>
-    <li><h3 data-i="p4t">الشاطئ</h3><p data-i="p4">شريط رملي طويل على المتوسط، يفصله حزام من الكثبان عن السبخة.</p></li>
+  <ul class="places" id="lieux">
+    <li><figure><img src="assets/places/zaouia.jpg" alt="" width="601" height="1078" loading="lazy"><figcaption data-i="p1c">باب الزاوية</figcaption></figure><h3 data-i="p1t">سيدي أحمد بن داود</h3><p data-i="p1">مقام الولي الصالح الذي يزوره الأهالي في العيد، ويحمل المهرجان الصيفي اسمه.</p></li>
+    <li><figure><img src="assets/places/tawba.jpg" alt="" width="588" height="755" loading="lazy"><figcaption data-i="p5c">الصومعة والقبة</figcaption></figure><h3 data-i="p5t">جامع التوبة</h3><p data-i="p5">من أقدم مباني المعمورة، ويُقال إن عمره نحو 400 سنة.</p></li>
+    <li><figure><img src="assets/places/ksar.jpg" alt="" width="960" height="1357" loading="lazy"><figcaption data-i="p2c">باب قديم في المعمورة</figcaption></figure><h3 data-i="p2t">القصر</h3><p data-i="p2">أقدم أحياء المدينة، بأزقته الضيقة وبيوته المبنية بالحجارة المحلية.</p></li>
+    <li><figure><img src="assets/places/bungalows.jpg" alt="" width="1280" height="505" loading="lazy"><figcaption data-i="p6c">بيوت بيضاء بأقواس وقباب بين النخيل</figcaption></figure><h3 data-i="p6t">البنغالوهات</h3><p data-i="p6">بيوت اصطياف قرب البحر، يُروى أنها بُنيت للسياحة في فترة الاستعمار الفرنسي.</p></li>
+    <li><figure><img src="assets/places/sebkha.jpg" alt="" width="960" height="432" loading="lazy"><figcaption data-i="p3c">طيور فوق السبخة</figcaption></figure><h3 data-i="p3t">السبخة</h3><p data-i="p3">94 هكتاراً ضمن موقع رامسار محمي، تقصده الطيور المهاجرة كل شتاء.</p></li>
+    <li><figure><img src="assets/places/shatt.jpg" alt="" width="516" height="387" loading="lazy"><figcaption data-i="p4c">الرمل والنخيل على حافة البحر</figcaption></figure><h3 data-i="p4t">الشاطئ</h3><p data-i="p4">شريط رملي طويل على المتوسط، يفصله حزام من الكثبان عن السبخة.</p></li>
   </ul>
+  <div class="map">
+    <figure class="frame"><img src="assets/places/carte.jpg" alt="صورة جوية للمعمورة وسبختها وشاطئها" width="624" height="626" loading="lazy"><svg viewBox="0 0 24 32" aria-hidden="true"><path d="M12 0a12 12 0 0 0-12 12c0 9 12 20 12 20s12-11 12-20A12 12 0 0 0 12 0Z" fill="#f4bd4c"/><circle cx="12" cy="12" r="5" fill="#183624"/></svg></figure>
+    <div>
+      <h3 data-i="mH">المعمورة على الخريطة</h3>
+      <p class="lead" data-i="mL">المدينة بين الحقول والسبخة والبحر، في ولاية نابل بالوطن القبلي.</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=El+Maamoura%2C+Nabeul%2C+Tunisia" target="_blank" rel="noopener" data-i="mB">افتح في خرائط Google</a>
+    </div>
+  </div>
   <p class="src" data-i="cS">المصادر: ويكيبيديا، بطاقة رامسار (2007).</p>
+  <p class="src"><span data-i="cC">الصور (مقصوصة في العرض):</span> <bdi><a href="https://commons.wikimedia.org/wiki/File:Porte_Al_Maamoura_2.jpg" target="_blank" rel="noopener">M.Rais</a> (<a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener">CC BY-SA 3.0</a>)</bdi> · <bdi><a href="https://commons.wikimedia.org/wiki/File:Sebkha_Maamoura_01.jpg" target="_blank" rel="noopener">Midouamine</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>)</bdi> · <bdi><a href="https://commons.wikimedia.org/wiki/File:El_Ma%C3%A2moura_et_Sebkha_El_Ma%C3%A2moura.jpg" target="_blank" rel="noopener">NASA</a></bdi></p>
+</section>
+
+<section class="year band v-town" id="traditions">
+  <h2 data-i="yH">العادات على مدار السنة</h2>
+  <div class="months" id="months" aria-hidden="true"></div>
+  <ul id="year"></ul>
+  <p class="note" data-i="yN">العيد والمولد يتبعان التقويم الهجري، فيتقدّمان نحو 11 يوماً كل سنة: التواريخ هنا تقريبية لسنة 2027. وفترات المهرجان والملوخية والزيتون تقريبية أيضاً. صورة الزيتون: Domaine Adonis.</p>
+</section>
+
+<section class="visit band v-town" id="visite">
+  <div>
+    <h2 data-i="tH">زوروا المعمورة</h2>
+    <figure><div class="frame"><img src="assets/places/ghouroub.jpg" alt="غروب الشمس على سبخة المعمورة" width="960" height="636" loading="lazy"></div><figcaption><span data-i="tC">غروب على السبخة</span> · <bdi><a href="https://commons.wikimedia.org/wiki/File:Lagune_de_Maamoura.jpg" target="_blank" rel="noopener">Mahdi ABDELLY</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>)</bdi></figcaption></figure>
+    <h3 data-i="t1t">الطريق من نابل</h3>
+    <p data-i="t1">المعمورة شرق نابل، على بعد بضعة كيلومترات بالسيارة أو التاكسي. إن جئت بالنقل العمومي، فاسأل في محطة نابل عن اللواج أو الحافلة المتجهة إلى المعمورة.</p>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;origin=Nabeul%2C+Tunisia&amp;destination=El+Maamoura%2C+Nabeul%2C+Tunisia" target="_blank" rel="noopener" data-i="t1b">الطريق على خرائط Google</a>
+  </div>
+  <div>
+    <h3 data-i="t2t">متى تأتون؟</h3>
+    <dl><div><dt data-i="s1t">الربيع</dt><dd data-i="s1">موسمنا المفضل: جمع الزهر وتقطيره في مارس وأفريل.</dd></div><div><dt data-i="s2t">الصيف</dt><dd data-i="s2">البحر ومهرجان سيدي بن داود.</dd></div><div><dt data-i="s3t">الشتاء</dt><dd data-i="s3">الطيور المهاجرة على السبخة.</dd></div></dl>
+    <h3 data-i="t3t">يوم في المعمورة</h3>
+    <dl><div><dt data-i="d1t">صباحاً</dt><dd data-i="d1">زاوية سيدي أحمد بن داود، ثم جامع التوبة وأزقة القصر.</dd></div><div><dt data-i="d2t">ظهراً</dt><dd data-i="d2">الشاطئ والسباحة.</dd></div><div><dt data-i="d3t">مساءً</dt><dd data-i="d3">غروب الشمس على السبخة.</dd></div></dl>
+  </div>
+</section>
+
+<section class="zman band v-town" id="zman">
+  <div class="top">
+    <div>
+      <h2 data-i="hH">المعمورة زمان</h2>
+      <p class="lead" data-i="hL">أزقة وأبواب وأقواس من زمن مضى. نجمع هنا الصور القديمة للمدينة حتى لا تضيع.</p>
+    </div>
+    <div>
+      <p data-i="hP">عندك صورة قديمة للمعمورة في ألبوم العائلة؟ راسلنا، واذكر المكان والتاريخ إن كنت تعرفهما.</p>
+      <a class="btn" href="#contact" data-i="hB">شاركنا صورة قديمة</a>
+    </div>
+  </div>
+  <div class="old">
+    <figure><div class="frame"><img src="assets/places/zman.jpg" alt="صورة قديمة بالأبيض والأسود لزقاق فيه أبواب وقوس ومارّة" width="1500" height="1192" loading="lazy"></div><figcaption data-i="hC">زقاق قديم</figcaption></figure>
+    <figure><img src="assets/places/zman-souk.jpg" alt="صورة قديمة لسوق فيه رجال وخيول" width="650" height="342" loading="lazy"><figcaption data-i="hD">يوم السوق</figcaption></figure>
+    <figure><img src="assets/places/zman-tentes.jpg" alt="صورة قديمة لباعة وخيام قرب جدار حجري" width="1140" height="728" loading="lazy"><figcaption data-i="hE">خيام الباعة قرب الجدار</figcaption></figure>
+  </div>
+  <p class="note" data-i="hN">صور مؤقتة لتجربة التصميم، ستُعوَّض بصور موثّقة للمعمورة.</p>
 </section>
 <div class="tiles" aria-hidden="true"></div>
 
-<section class="jci band" id="jci">
+<section class="jci band v-home" id="jci">
   <img src="assets/jci-maamoura.png" alt="JCI Maamoura" width="505" height="245" loading="lazy">
   <div>
     <h2 data-i="jH">وراء الكاميرا، شباب JCI Maamoura</h2>
@@ -176,11 +251,12 @@
   </div>
 </section>
 
-<section class="contact band" id="contact">
+<section class="contact band v-home" id="contact">
   <div>
     <h2 data-i="kH">عندك حكاية؟ نصوّروها معاً</h2>
     <p class="lead" data-i="kL">سواء كنت صاحب حرفة أو عائلة تحافظ على عادة أو مؤسسة تريد دعم المشروع، راسلنا.</p>
     <ul class="social">
+      <li class="wa"><a href="https://wa.me/21655721551" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.500 20.500l1.300-4.500a8.500 8.500 0 1 1 3.300 3.200z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8.300 7.500c.5-.5 1.200-.4 1.500.2l.7 1.500c.2.400 0 .800-.5 1.400.6 1.300 1.600 2.300 3 2.900.6-.6 1-.9 1.500-.6l1.500.8c.5.3.6 1 .1 1.500-.9 1-2.200 1.200-3.700.5-2.200-1-3.800-2.600-4.700-4.700-.6-1.400-.3-2.700.6-3.500z" fill="currentColor"/></svg><span>WhatsApp <bdi>+216 55 721 551</bdi></span></a></li>
       <li><a href="mailto:jci.maamoura@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.500h18v13H3zM3.500 6.500l8.500 6.500 8.500-6.500" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg><bdi>jci.maamoura@gmail.com</bdi></a></li>
       <li><a href="https://www.instagram.com/foundou_el_maamoura" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.2" cy="6.8" r="1.3" fill="currentColor"/></svg>Instagram</a></li>
       <li><a href="https://www.facebook.com/profile.php?id=61587100054564" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.7 21v-8h2.8l.5-3.3h-3.3V7.6c0-1 .4-1.6 1.7-1.6H17V3.1C16.6 3 15.7 3 14.7 3c-2.700 0-4.400 1.600-4.400 4.300v2.400H7.400V13h2.900v8z" fill="currentColor"/></svg>Facebook</a></li>
@@ -200,9 +276,9 @@
     <label><span data-i="f5">فكرتك في بضعة أسطر</span><textarea id="f-idea" name="idea" rows="4" required></textarea></label>
     <button class="btn" type="submit" data-i="f6">جهّز رسالتي</button>
     <div id="ready" hidden tabindex="-1">
-      <p data-i="r1">رسالتك جاهزة. أرسلها بالبريد الإلكتروني، أو انسخها وأرسلها إلينا على إنستغرام أو فيسبوك.</p>
+      <p data-i="r1">رسالتك جاهزة. أرسلها عبر واتساب أو بالبريد الإلكتروني، أو انسخها وأرسلها إلينا على إنستغرام.</p>
       <pre id="msg"></pre>
-      <div class="cta"><a class="btn" id="mail" href="mailto:jci.maamoura@gmail.com" data-i="r0">إرسال بالبريد</a><button class="btn line" type="button" id="copy" data-i="r2">نسخ الرسالة</button><a class="btn line" href="https://ig.me/m/foundou_el_maamoura" target="_blank" rel="noopener" data-i="r3">فتح إنستغرام</a></div>
+      <div class="cta"><a class="btn" id="wa" href="https://wa.me/21655721551" target="_blank" rel="noopener" data-i="r4">إرسال عبر واتساب</a><a class="btn line" id="mail" href="mailto:jci.maamoura@gmail.com" data-i="r0">إرسال بالبريد</a><button class="btn line" type="button" id="copy" data-i="r2">نسخ الرسالة</button><a class="btn line" href="https://ig.me/m/foundou_el_maamoura" target="_blank" rel="noopener" data-i="r3">فتح إنستغرام</a></div>
     </div>
   </form>
 </section>
